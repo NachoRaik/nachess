@@ -1,0 +1,16 @@
+{
+  "name": "nachess",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @nachess/web",
+    "build": "npm run build -w @nachess/web",
+    "preview": "npm run preview -w @nachess/web",
+    "test": "npm test -w @nachess/core",
+    "typecheck": "npm run typecheck -w @nachess/core && npm run typecheck -w @nachess/web"
+  }
+}
